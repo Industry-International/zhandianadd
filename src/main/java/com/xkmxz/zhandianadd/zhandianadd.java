@@ -36,7 +36,7 @@ import org.slf4j.Logger;
 @Mod(zhandianadd.MODID)
 public class zhandianadd {
     // Define mod id in a common place for everything to reference
-    public static final String MODID = "zhandian";
+    public static final String MODID = "zhandianadd";
     // Directly reference a slf4j logger
     private static final Logger LOGGER = LogUtils.getLogger();
     // Create a Deferred Register to hold Blocks which will all be registered under the "zhandian" namespace

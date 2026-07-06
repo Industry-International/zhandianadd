@@ -4,6 +4,7 @@
   "package": "com.xkmxz.zhandian.mixin",
   "compatibilityLevel": "JAVA_21",
   "mixins": [
+    "ZhanDianJinGongMixin"
   ],
   "client": [
   ],
