@@ -1,4 +1,4 @@
-package com.xkmxz.zhandian;
+package com.xkmxz.zhandianadd;
 
 import com.mojang.logging.LogUtils;
 import net.minecraft.client.Minecraft;

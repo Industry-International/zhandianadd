@@ -1,4 +1,4 @@
-package com.xkmxz.zhandian;
+package com.xkmxz.zhandianadd;
 
 import net.minecraft.core.registries.BuiltInRegistries;
 import net.minecraft.resources.ResourceLocation;
