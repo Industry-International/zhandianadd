@@ -33,8 +33,8 @@ import net.neoforged.neoforge.registries.DeferredRegister;
 import org.slf4j.Logger;
 
 // The value here should match an entry in the META-INF/neoforge.mods.toml file
-@Mod(Zhandian.MODID)
-public class Zhandian {
+@Mod(zhandianadd.MODID)
+public class zhandianadd {
     // Define mod id in a common place for everything to reference
     public static final String MODID = "zhandian";
     // Directly reference a slf4j logger
@@ -61,7 +61,7 @@ public class Zhandian {
 
     // The constructor for the mod class is the first code that is run when your mod is loaded.
     // FML will recognize some parameter types like IEventBus or ModContainer and pass them in automatically.
-    public Zhandian(IEventBus modEventBus, ModContainer modContainer) {
+    public zhandianadd(IEventBus modEventBus, ModContainer modContainer) {
         // Register the commonSetup method for modloading
         modEventBus.addListener(this::commonSetup);
 
