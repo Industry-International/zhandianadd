@@ -18,11 +18,11 @@ import org.spongepowered.asm.mixin.injection.callback.CallbackInfo;
 /**
  * Mixin - 在 ZhanDianJinGongProcedure.execute() 尾部注入解锁触发。
  * <p>
- * 逻辑：已完全占领的小站点，若其所属大站点未被完全攻陷，
- * 且防守方玩家进入站点范围，则将 YiZhanLing 翻回 false。
- * 原模组的争夺逻辑会自动接手处理后续的进度压制、归零、归还。
+ * 已完全占领的小站点，若所属大站点未被完全攻陷，
+ * 且防守方玩家进入站点范围，则 YiZhanLing 翻回 false。
  * <p>
- * 不改 ZhanLing 值、不改 Team、不改任何列表 —— 只翻一个开关。
+ * 不做任何时间守卫，完全跟随原模组的调用节奏。
+ * 不修改 ZhanLing、Team、列表 —— 只翻一个开关。
  */
 @Mixin(targets = "net.mcreator.zhandian.procedures.ZhanDianJinGongProcedure")
 public class ZhanDianJinGongMixin {
@@ -42,9 +42,6 @@ public class ZhanDianJinGongMixin {
 
         // 只有已完全占领的小站点才需要"解锁"
         if (!data.get(ZhanDianEntity.DATA_YiZhanLing)) return;
-
-        // 与原始方法同步，每 20 tick 一次
-        if (level.dayTime() % 20 != 0) return;
 
         // 获取所属大站点名
         String bigPointName = data.get(ZhanDianEntity.DATA_DaZhanDianName);
@@ -75,14 +72,9 @@ public class ZhanDianJinGongMixin {
         // 防守方在场 → 解锁，让原模组争夺逻辑接手
         if (defenderPresent) {
             data.set(ZhanDianEntity.DATA_YiZhanLing, false);
-            // 不改 ZhanLing、不改 Team、不改任何列表
-            // 下个 Tick 原始代码看到 YiZhanLing = false，自动走争夺流程
         }
     }
 
-    /**
-     * 获取存活实体对应的计分板队伍名称。
-     */
     private static String getPlayerTeamName(LivingEntity entity) {
         Scoreboard scoreboard = entity.level().getScoreboard();
         String name = (entity instanceof Player player)
