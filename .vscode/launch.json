@@ -1,0 +1,93 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "type": "java",
+      "request": "launch",
+      "name": "Client",
+      "presentation": {
+        "group": "Mod Development - zhandian",
+        "order": 0
+      },
+      "projectName": "zhandian",
+      "mainClass": "net.neoforged.devlaunch.Main",
+      "args": [
+        "@D:\\开发\\攻防战地图\\zhandian\\build\\moddev\\clientRunProgramArgs.txt"
+      ],
+      "vmArgs": [
+        "@D:\\开发\\攻防战地图\\zhandian\\build\\moddev\\clientRunVmArgs.txt",
+        "-Dfml.modFolders\u003dzhandian%%D:\\开发\\攻防战地图\\zhandian\\bin\\main"
+      ],
+      "cwd": "${workspaceFolder}\\run",
+      "env": {},
+      "console": "internalConsole",
+      "shortenCommandLine": "none"
+    },
+    {
+      "type": "java",
+      "request": "launch",
+      "name": "Data",
+      "presentation": {
+        "group": "Mod Development - zhandian",
+        "order": 1
+      },
+      "projectName": "zhandian",
+      "mainClass": "net.neoforged.devlaunch.Main",
+      "args": [
+        "@D:\\开发\\攻防战地图\\zhandian\\build\\moddev\\dataRunProgramArgs.txt"
+      ],
+      "vmArgs": [
+        "@D:\\开发\\攻防战地图\\zhandian\\build\\moddev\\dataRunVmArgs.txt",
+        "-Dfml.modFolders\u003dzhandian%%D:\\开发\\攻防战地图\\zhandian\\bin\\main"
+      ],
+      "cwd": "${workspaceFolder}\\run",
+      "env": {},
+      "console": "internalConsole",
+      "shortenCommandLine": "none"
+    },
+    {
+      "type": "java",
+      "request": "launch",
+      "name": "GameTestServer",
+      "presentation": {
+        "group": "Mod Development - zhandian",
+        "order": 2
+      },
+      "projectName": "zhandian",
+      "mainClass": "net.neoforged.devlaunch.Main",
+      "args": [
+        "@D:\\开发\\攻防战地图\\zhandian\\build\\moddev\\gameTestServerRunProgramArgs.txt"
+      ],
+      "vmArgs": [
+        "@D:\\开发\\攻防战地图\\zhandian\\build\\moddev\\gameTestServerRunVmArgs.txt",
+        "-Dfml.modFolders\u003dzhandian%%D:\\开发\\攻防战地图\\zhandian\\bin\\main"
+      ],
+      "cwd": "${workspaceFolder}\\run",
+      "env": {},
+      "console": "internalConsole",
+      "shortenCommandLine": "none"
+    },
+    {
+      "type": "java",
+      "request": "launch",
+      "name": "Server",
+      "presentation": {
+        "group": "Mod Development - zhandian",
+        "order": 3
+      },
+      "projectName": "zhandian",
+      "mainClass": "net.neoforged.devlaunch.Main",
+      "args": [
+        "@D:\\开发\\攻防战地图\\zhandian\\build\\moddev\\serverRunProgramArgs.txt"
+      ],
+      "vmArgs": [
+        "@D:\\开发\\攻防战地图\\zhandian\\build\\moddev\\serverRunVmArgs.txt",
+        "-Dfml.modFolders\u003dzhandian%%D:\\开发\\攻防战地图\\zhandian\\bin\\main"
+      ],
+      "cwd": "${workspaceFolder}\\run",
+      "env": {},
+      "console": "internalConsole",
+      "shortenCommandLine": "none"
+    }
+  ]
+}
